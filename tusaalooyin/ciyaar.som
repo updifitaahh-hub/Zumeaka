@@ -14,3 +14,16 @@ intay run:
         qor_cas("Wuu ka yar yahay! Isku day lambar ka weyn.")
     kale:
         qor_cas("Wuu ka weyn yahay! Isku day lambar ka yar.")
+## Sida loo ciyaaro Ciyaarta (Play the Game)
+
+Marka aad rakibto `updifitax`, waxaad ciyaari kartaa ciyaarta qiyaasta lambarka adigoo qoraya:
+
+```bash
+updifitax tusaalooyin/ciyaar.som
+```
+
+Sidoo kale waxaad tijaabin kartaa xisaabiyaha sarifka:
+```bash
+updifitax tusaalooyin/xisaab.som
+```
+
