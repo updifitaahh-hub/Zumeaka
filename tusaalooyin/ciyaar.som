@@ -1,0 +1,16 @@
+qor_cagaar("=== CIYAARTA Qiyaasta Lambarka ===")
+sirta = nasiib(1, 10)
+isku_day = 0
+
+intay run:
+    jawaab = tiro(weydii("Qiyaas lambar u dhexeeya 1 ilaa 10: "))
+    isku_day = isku_day + 1
+    
+    haddii jawaab == sirta:
+        qor_cagaar("HAMBALYO! Waad heshay lambarka sirta ah (" + qoraal(sirta) + ")!")
+        qor("Waxaad ku heshay " + qoraal(isku_day) + " isku day.")
+        break
+    haddii_kale jawaab < sirta:
+        qor_cas("Wuu ka yar yahay! Isku day lambar ka weyn.")
+    kale:
+        qor_cas("Wuu ka weyn yahay! Isku day lambar ka yar.")
