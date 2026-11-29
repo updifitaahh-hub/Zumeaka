@@ -1,0 +1,9 @@
+qor("=== Xisaabiyaha Sarifka Dollarka ===")
+dollar = tiro(weydii("Geli lacagta Dollarka ($): "))
+shilin = dollar * 27000
+
+haddii dollar >= 100:
+    qor("Waa lacag badan! Waa: " + qoraal(shilin) + " Sh.So")
+kale:
+    qor("Lacagtaadu waa: " + qoraal(shilin) + " Sh.So")
+
